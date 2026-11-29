@@ -1,0 +1,27 @@
+
+Pinging www.tencent.com.eo.dnse5.com [112.13.210.86] with 32 bytes of data:
+Reply from 112.13.210.86: bytes=32 time=19ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=42ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=35ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=9ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=18ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=15ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=21ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=8ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=11ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=13ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=11ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=13ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=9ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=9ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=15ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=18ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=9ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=12ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=11ms TTL=53
+Reply from 112.13.210.86: bytes=32 time=14ms TTL=53
+
+Ping statistics for 112.13.210.86:
+    Packets: Sent = 20, Received = 20, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 8ms, Maximum = 42ms, Average = 15ms

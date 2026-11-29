@@ -1,0 +1,27 @@
+
+Pinging www.zhihu.com.eo.dnse0.com [39.173.157.74] with 32 bytes of data:
+Reply from 39.173.157.74: bytes=32 time=272ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=529ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=24ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=73ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=72ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=65ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=50ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=27ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=16ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=25ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=18ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=25ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=33ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=16ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=17ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=24ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=18ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=46ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=28ms TTL=50
+Reply from 39.173.157.74: bytes=32 time=23ms TTL=50
+
+Ping statistics for 39.173.157.74:
+    Packets: Sent = 20, Received = 20, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 16ms, Maximum = 529ms, Average = 70ms
