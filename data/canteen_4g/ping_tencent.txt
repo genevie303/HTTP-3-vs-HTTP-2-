@@ -1,0 +1,27 @@
+
+Pinging www.tencent.com.eo.dnse5.com [101.71.73.135] with 32 bytes of data:
+Reply from 101.71.73.135: bytes=32 time=39ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=53ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=44ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=91ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=71ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=64ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=46ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=42ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=59ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=58ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=54ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=40ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=61ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=54ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=38ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=42ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=49ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=61ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=38ms TTL=51
+Reply from 101.71.73.135: bytes=32 time=42ms TTL=51
+
+Ping statistics for 101.71.73.135:
+    Packets: Sent = 20, Received = 20, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 38ms, Maximum = 91ms, Average = 52ms
