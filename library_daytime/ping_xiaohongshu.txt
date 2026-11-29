@@ -1,0 +1,27 @@
+
+Pinging www.xiaohongshu.com [81.69.116.86] with 32 bytes of data:
+Reply from 81.69.116.86: bytes=32 time=9ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=10ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=9ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=9ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=11ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=10ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=12ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=10ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=9ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=9ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=17ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=10ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=12ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=13ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=10ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=13ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=10ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=13ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=10ms TTL=49
+Reply from 81.69.116.86: bytes=32 time=19ms TTL=49
+
+Ping statistics for 81.69.116.86:
+    Packets: Sent = 20, Received = 20, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 9ms, Maximum = 19ms, Average = 11ms
