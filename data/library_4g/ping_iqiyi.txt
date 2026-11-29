@@ -1,0 +1,27 @@
+
+Pinging ipv6-static.dns.iqiyi.com [123.129.218.118] with 32 bytes of data:
+Reply from 123.129.218.118: bytes=32 time=76ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=53ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=53ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=49ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=52ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=57ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=53ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=50ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=62ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=51ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=49ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=51ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=54ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=54ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=50ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=51ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=52ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=58ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=60ms TTL=53
+Reply from 123.129.218.118: bytes=32 time=49ms TTL=53
+
+Ping statistics for 123.129.218.118:
+    Packets: Sent = 20, Received = 20, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 49ms, Maximum = 76ms, Average = 54ms
