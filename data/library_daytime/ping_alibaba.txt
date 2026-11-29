@@ -1,0 +1,27 @@
+
+Pinging secgw-cloud-hz-scproxy.alibaba.com.gds.alibabadns.com [203.119.204.250] with 32 bytes of data:
+Reply from 203.119.204.250: bytes=32 time=35ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=35ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=41ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=37ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=126ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=85ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=37ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=37ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=41ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=42ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=37ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=35ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=35ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=40ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=35ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=37ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=34ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=37ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=37ms TTL=85
+Reply from 203.119.204.250: bytes=32 time=36ms TTL=85
+
+Ping statistics for 203.119.204.250:
+    Packets: Sent = 20, Received = 20, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 34ms, Maximum = 126ms, Average = 43ms
