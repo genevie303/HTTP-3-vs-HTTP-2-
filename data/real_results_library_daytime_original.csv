@@ -1,0 +1,125 @@
+time,location,site,proto_wanted,proto_got,run,connect_ms,ttfb_ms,load_ms,error
+2026-11-29T11:31:15,library-daytime,www.xiaohongshu.com,h2,h2,1,0,32.9,707.9,
+2026-11-29T11:31:19,library-daytime,www.xiaohongshu.com,h3,h3,1,0,32.1,714.4,
+2026-11-29T11:31:23,library-daytime,www.zhihu.com,h2,h2,1,0,312.7,3196.8,
+2026-11-29T11:31:26,library-daytime,www.zhihu.com,h3,h3,1,0,395.8,2886.2,
+2026-11-29T11:31:30,library-daytime,www.alibaba.com,h2,h2,1,90.2,240.5,2502.6,
+2026-11-29T11:31:33,library-daytime,www.alibaba.com,h3,h3,1,48.3,212.1,2269.1,
+2026-11-29T11:31:36,library-daytime,www.tencent.com,h2,h2,1,47.2,139.8,192,
+2026-11-29T11:31:37,library-daytime,www.tencent.com,h3,h3,1,20.8,112.2,148.9,
+2026-11-29T11:31:38,library-daytime,www.iqiyi.com,h2,h2,1,49.6,204.2,3844.7,
+2026-11-29T11:31:42,library-daytime,www.iqiyi.com,h3,h3,1,35.7,136.1,2376.7,
+2026-11-29T11:31:45,library-daytime,www.xiaohongshu.com,h3,,2,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.xiaohongshu.com/
+Call log:
+  - navigating to ""https://www.xiaohongshu.com/"", waiting until ""load""
+"
+2026-11-29T11:31:46,library-daytime,www.xiaohongshu.com,h2,h2,2,0,25.4,643.4,
+2026-11-29T11:31:50,library-daytime,www.zhihu.com,h3,h3,2,0,280.3,2838.8,
+2026-11-29T11:31:53,library-daytime,www.zhihu.com,h2,h2,2,0,344.8,3391.1,
+2026-11-29T11:31:57,library-daytime,www.alibaba.com,h3,h3,2,52.8,212,2216.4,
+2026-11-29T11:32:00,library-daytime,www.alibaba.com,h2,h2,2,89.9,249.7,2649.2,
+2026-11-29T11:32:04,library-daytime,www.tencent.com,h3,h3,2,26,112.1,147.9,
+2026-11-29T11:32:04,library-daytime,www.tencent.com,h2,h2,2,35.8,121.1,159.4,
+2026-11-29T11:32:05,library-daytime,www.iqiyi.com,h3,h3,2,39.6,140.4,2443.6,
+2026-11-29T11:32:08,library-daytime,www.iqiyi.com,h2,h2,2,46.5,158.4,2435.7,
+2026-11-29T11:32:11,library-daytime,www.xiaohongshu.com,h2,h2,3,0,28.6,668,
+2026-11-29T11:32:15,library-daytime,www.xiaohongshu.com,h3,h3,3,0,29.9,634.3,
+2026-11-29T11:32:20,library-daytime,www.zhihu.com,h2,h2,3,0,268.8,2721.7,
+2026-11-29T11:32:23,library-daytime,www.zhihu.com,h3,h3,3,0,352.4,2902.6,
+2026-11-29T11:32:27,library-daytime,www.alibaba.com,h2,h2,3,96.9,266.4,2672.8,
+2026-11-29T11:32:30,library-daytime,www.alibaba.com,h3,h3,3,44.4,186.7,2635.2,
+2026-11-29T11:32:33,library-daytime,www.tencent.com,h2,h2,3,20.5,108.3,143.2,
+2026-11-29T11:32:34,library-daytime,www.tencent.com,h3,h3,3,26.1,111.3,148.6,
+2026-11-29T11:32:35,library-daytime,www.iqiyi.com,h2,h2,3,54.1,162.7,2421.1,
+2026-11-29T11:32:38,library-daytime,www.iqiyi.com,h3,h3,3,34.3,130.7,2357.2,
+2026-11-29T11:32:41,library-daytime,www.xiaohongshu.com,h3,h3,4,0,26.5,693.9,
+2026-11-29T11:32:44,library-daytime,www.xiaohongshu.com,h2,h2,4,0,30.7,665.7,
+2026-11-29T11:32:48,library-daytime,www.zhihu.com,h3,h3,4,0,275.3,2888.4,
+2026-11-29T11:32:52,library-daytime,www.zhihu.com,h2,h2,4,0,435.8,3079.3,
+2026-11-29T11:32:55,library-daytime,www.alibaba.com,h3,h3,4,46.6,205.7,2537.7,
+2026-11-29T11:32:59,library-daytime,www.alibaba.com,h2,h2,4,87.2,247.1,2538.2,
+2026-11-29T11:33:02,library-daytime,www.tencent.com,h3,,4,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.tencent.com/
+Call log:
+  - navigating to ""https://www.tencent.com/"", waiting until ""load""
+"
+2026-11-29T11:33:02,library-daytime,www.tencent.com,h2,h2,4,19,108.4,146.1,
+2026-11-29T11:33:03,library-daytime,www.iqiyi.com,h3,h3,4,31.9,142,4632.7,
+2026-11-29T11:33:08,library-daytime,www.iqiyi.com,h2,h2,4,47,144.3,4640.6,
+2026-11-29T11:33:14,library-daytime,www.xiaohongshu.com,h2,h2,5,0,31,681.6,
+2026-11-29T11:33:18,library-daytime,www.xiaohongshu.com,h3,,5,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.xiaohongshu.com/
+Call log:
+  - navigating to ""https://www.xiaohongshu.com/"", waiting until ""load""
+"
+2026-11-29T11:33:18,library-daytime,www.zhihu.com,h2,h2,5,0,364.7,2977.8,
+2026-11-29T11:33:22,library-daytime,www.zhihu.com,h3,,5,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.zhihu.com/
+Call log:
+  - navigating to ""https://www.zhihu.com/"", waiting until ""load""
+"
+2026-11-29T11:33:23,library-daytime,www.alibaba.com,h2,h2,5,88.4,278.7,3029.9,
+2026-11-29T11:33:26,library-daytime,www.alibaba.com,h3,h3,5,48.4,195.7,2211.9,
+2026-11-29T11:33:29,library-daytime,www.tencent.com,h2,h2,5,31.7,111.1,149.2,
+2026-11-29T11:33:30,library-daytime,www.tencent.com,h3,h3,5,16.6,110.1,144.3,
+2026-11-29T11:33:31,library-daytime,www.iqiyi.com,h2,h2,5,71.3,175.1,3682.2,
+2026-11-29T11:33:35,library-daytime,www.iqiyi.com,h3,h3,5,32.2,121.7,3772.3,
+2026-11-29T11:33:40,library-daytime,www.xiaohongshu.com,h3,h3,6,0,26,658.8,
+2026-11-29T11:33:43,library-daytime,www.xiaohongshu.com,h2,h2,6,0,28.2,641.5,
+2026-11-29T11:33:47,library-daytime,www.zhihu.com,h3,h3,6,0,262.6,2800.1,
+2026-11-29T11:33:50,library-daytime,www.zhihu.com,h2,h2,6,0,250,2799.8,
+2026-11-29T11:33:54,library-daytime,www.alibaba.com,h3,h3,6,81.3,252.1,2426.7,
+2026-11-29T11:33:57,library-daytime,www.alibaba.com,h2,h2,6,208.6,372,2689.6,
+2026-11-29T11:34:00,library-daytime,www.tencent.com,h3,,6,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.tencent.com/
+Call log:
+  - navigating to ""https://www.tencent.com/"", waiting until ""load""
+"
+2026-11-29T11:34:01,library-daytime,www.tencent.com,h2,h2,6,96.2,203.4,264.4,
+2026-11-29T11:34:02,library-daytime,www.iqiyi.com,h3,h3,6,38,131.7,2402.6,
+2026-11-29T11:34:05,library-daytime,www.iqiyi.com,h2,h2,6,49.7,141.5,3776.2,
+2026-11-29T11:34:09,library-daytime,www.xiaohongshu.com,h2,h2,7,0,28.5,651.6,
+2026-11-29T11:34:13,library-daytime,www.xiaohongshu.com,h3,,7,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.xiaohongshu.com/
+Call log:
+  - navigating to ""https://www.xiaohongshu.com/"", waiting until ""load""
+"
+2026-11-29T11:34:14,library-daytime,www.zhihu.com,h2,h2,7,0,328.9,2822.3,
+2026-11-29T11:34:17,library-daytime,www.zhihu.com,h3,h3,7,0,255.4,2831.6,
+2026-11-29T11:34:21,library-daytime,www.alibaba.com,h2,h2,7,78.4,219.8,2831.4,
+2026-11-29T11:34:24,library-daytime,www.alibaba.com,h3,h3,7,48.9,211.2,3064.2,
+2026-11-29T11:34:28,library-daytime,www.tencent.com,h2,h2,7,27.6,109.2,141.6,
+2026-11-29T11:34:29,library-daytime,www.tencent.com,h3,h3,7,23.3,109.3,148.3,
+2026-11-29T11:34:29,library-daytime,www.iqiyi.com,h2,h2,7,55,148,4272.6,
+2026-11-29T11:34:34,library-daytime,www.iqiyi.com,h3,h3,7,40.2,140.9,2683.5,
+2026-11-29T11:34:38,library-daytime,www.xiaohongshu.com,h3,h3,8,0,26.4,858.6,
+2026-11-29T11:34:42,library-daytime,www.xiaohongshu.com,h2,h2,8,0,46,743.4,
+2026-11-29T11:34:46,library-daytime,www.zhihu.com,h3,,8,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.zhihu.com/
+Call log:
+  - navigating to ""https://www.zhihu.com/"", waiting until ""load""
+"
+2026-11-29T11:34:46,library-daytime,www.zhihu.com,h2,h2,8,0,410.9,3165.7,
+2026-11-29T11:34:50,library-daytime,www.alibaba.com,h3,h3,8,55.8,208.1,3019.1,
+2026-11-29T11:34:54,library-daytime,www.alibaba.com,h2,h2,8,74.5,216.5,2678.3,
+2026-11-29T11:34:57,library-daytime,www.tencent.com,h3,h3,8,20.4,110.4,149.1,
+2026-11-29T11:34:58,library-daytime,www.tencent.com,h2,h2,8,113.3,206.4,242.4,
+2026-11-29T11:34:59,library-daytime,www.iqiyi.com,h3,h3,8,33.1,127.3,3831.5,
+2026-11-29T11:35:03,library-daytime,www.iqiyi.com,h2,h2,8,48.1,143.9,3713.5,
+2026-11-29T11:35:08,library-daytime,www.xiaohongshu.com,h2,h2,9,0,81.9,966.5,
+2026-11-29T11:35:12,library-daytime,www.xiaohongshu.com,h3,,9,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.xiaohongshu.com/
+Call log:
+  - navigating to ""https://www.xiaohongshu.com/"", waiting until ""load""
+"
+2026-11-29T11:35:13,library-daytime,www.zhihu.com,h2,h2,9,0,284,3744.7,
+2026-11-29T11:35:17,library-daytime,www.zhihu.com,h3,h3,9,0,271.5,2843.7,
+2026-11-29T11:35:21,library-daytime,www.alibaba.com,h2,h2,9,84.9,233.8,2238.6,
+2026-11-29T11:35:23,library-daytime,www.alibaba.com,h3,h3,9,51.7,198.1,2183.2,
+2026-11-29T11:35:26,library-daytime,www.tencent.com,h2,h2,9,31.3,115.9,149.4,
+2026-11-29T11:35:27,library-daytime,www.tencent.com,h3,h3,9,24.5,114.1,148.4,
+2026-11-29T11:35:28,library-daytime,www.iqiyi.com,h2,h2,9,46.5,139.2,2349.9,
+2026-11-29T11:35:31,library-daytime,www.iqiyi.com,h3,h3,9,33,125.8,9177.5,
+2026-11-29T11:35:41,library-daytime,www.xiaohongshu.com,h3,h3,10,0,32.7,735.5,
+2026-11-29T11:35:44,library-daytime,www.xiaohongshu.com,h2,h2,10,0,25.1,622.5,
+2026-11-29T11:35:48,library-daytime,www.zhihu.com,h3,h3,10,0,288.8,2705.6,
+2026-11-29T11:35:51,library-daytime,www.zhihu.com,h2,h2,10,0,751.6,3393.2,
+2026-11-29T11:35:55,library-daytime,www.alibaba.com,h3,h3,10,51,216.5,2673.5,
+2026-11-29T11:35:59,library-daytime,www.alibaba.com,h2,h2,10,91.1,233.4,2611.2,
+2026-11-29T11:36:02,library-daytime,www.tencent.com,h3,h3,10,29.3,122.4,159.9,
+2026-11-29T11:36:03,library-daytime,www.tencent.com,h2,h2,10,35.9,124.9,161,
+2026-11-29T11:36:03,library-daytime,www.iqiyi.com,h3,h3,10,36.8,131,2798.6,
+2026-11-29T11:36:07,library-daytime,www.iqiyi.com,h2,h2,10,51.4,152.3,2325.8,
