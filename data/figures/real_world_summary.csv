@@ -1,0 +1,17 @@
+﻿location,csv_file,protocol,total_attempts,successful,failed,success_rate_percent,median_load_ms
+Library Daytime Wi-Fi,data/library_daytime/real_results_library_daytime_original.csv,HTTP/2,50,50,0,100.0,2469.15
+Library Daytime Wi-Fi,data/library_daytime/real_results_library_daytime_original.csv,HTTP/3,50,42,8,84.0,2414.65
+Library 4G,data/library_4g/real_results_library_4g.csv,HTTP/2,50,49,1,98.0,2413.9
+Library 4G,data/library_4g/real_results_library_4g.csv,HTTP/3,50,43,7,86.0,2835.8
+Canteen Wi-Fi,data/canteen/real_results_canteen.csv,HTTP/2,50,50,0,100.0,2936.8
+Canteen Wi-Fi,data/canteen/real_results_canteen.csv,HTTP/3,50,46,4,92.0,2935.45
+Canteen 4G,data/canteen_4g/real_results_canteen_4g.csv,HTTP/2,50,50,0,100.0,10944.95
+Canteen 4G,data/canteen_4g/real_results_canteen_4g.csv,HTTP/3,50,44,6,88.0,8558.35
+Dorm Night Wi-Fi,data/dorm_night/real_results_dorm_night.csv,HTTP/2,50,50,0,100.0,2510.6
+Dorm Night Wi-Fi,data/dorm_night/real_results_dorm_night.csv,HTTP/3,50,45,5,90.0,2545.6
+Dorm 4G,data/dorm_4g/real_results_dorm_4g.csv,HTTP/2,50,50,0,100.0,10056.55
+Dorm 4G,data/dorm_4g/real_results_dorm_4g.csv,HTTP/3,50,41,9,82.0,7651.5
+East 1 Teaching Building Wi-Fi,data/classroom_east1_daytime/real_results_classroom_east1_daytime_rerun.csv,HTTP/2,50,50,0,100.0,2428.55
+East 1 Teaching Building Wi-Fi,data/classroom_east1_daytime/real_results_classroom_east1_daytime_rerun.csv,HTTP/3,50,46,4,92.0,2670.25
+East 1 Teaching Building 4G,data/classroom_east1_daytime_4G/real_results_classroom_east1_4g_rerun2.csv,HTTP/2,50,50,0,100.0,2192.9
+East 1 Teaching Building 4G,data/classroom_east1_daytime_4G/real_results_classroom_east1_4g_rerun2.csv,HTTP/3,50,42,8,84.0,2217.5
