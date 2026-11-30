@@ -25,4 +25,4 @@ This project investigates three research questions:
 2. Does the performance gap differ between many small files and one large file?
 3. Do controlled laboratory results also hold on real ZJU campus networks?
 
-The project compares HTTP/2 and HTTP/3 through controlled experiments and real-world measurements. The final findings will be summarized after all measurements and analysis are completed.
+The project compares HTTP/2 and HTTP/3 through controlled experiments and real-world measurements. Our campus measurements show that HTTP/3 was faster in terms of median page load time in four out of eight network conditions, but its overall success rate was lower than HTTP/2.
