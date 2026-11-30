@@ -1,0 +1,27 @@
+
+Pinging bd-l7-online-global-zh-v6.s.vedcdnlb.com [112.65.95.216] with 32 bytes of data:
+Reply from 112.65.95.216: bytes=32 time=38ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=35ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=62ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=29ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=27ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=28ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=29ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=28ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=26ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=27ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=30ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=28ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=29ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=28ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=29ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=32ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=35ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=32ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=27ms TTL=57
+Reply from 112.65.95.216: bytes=32 time=28ms TTL=57
+
+Ping statistics for 112.65.95.216:
+    Packets: Sent = 20, Received = 20, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 26ms, Maximum = 62ms, Average = 31ms
