@@ -1,0 +1,27 @@
+
+Pinging ipv6-static.dns.iqiyi.com [223.99.247.7] with 32 bytes of data:
+Reply from 223.99.247.7: bytes=32 time=20ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=19ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=21ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=22ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=19ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=19ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=19ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=19ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=20ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=20ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=19ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=19ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=19ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=19ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=19ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=20ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=19ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=19ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=21ms TTL=50
+Reply from 223.99.247.7: bytes=32 time=19ms TTL=50
+
+Ping statistics for 223.99.247.7:
+    Packets: Sent = 20, Received = 20, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 19ms, Maximum = 22ms, Average = 19ms
