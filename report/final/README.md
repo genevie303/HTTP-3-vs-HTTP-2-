@@ -13,4 +13,4 @@ Team members and student IDs:
 | --- | --- | --- |
 | Genevie | | A · Server |
 | | | B · Automation |
-| | | C · Analysis |
+| Calista| 3240300165 | C · Analysis |
