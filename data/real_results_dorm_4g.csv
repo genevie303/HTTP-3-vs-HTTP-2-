@@ -1,0 +1,128 @@
+time,location,site,proto_wanted,proto_got,run,connect_ms,ttfb_ms,load_ms,error
+2026-11-29T19:22:22,dorm-4g-hotspot,www.xiaohongshu.com,h2,h2,1,0,2780.1,8614.1,
+2026-11-29T19:22:31,dorm-4g-hotspot,www.xiaohongshu.com,h3,h3,1,0,460.5,6152.1,
+2026-11-29T19:22:38,dorm-4g-hotspot,www.zhihu.com,h2,h2,1,0,2894.1,9858.7,
+2026-11-29T19:22:48,dorm-4g-hotspot,www.zhihu.com,h3,,1,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.zhihu.com/
+Call log:
+  - navigating to ""https://www.zhihu.com/"", waiting until ""load""
+"
+2026-11-29T19:22:49,dorm-4g-hotspot,www.alibaba.com,h2,h2,1,2491,2727.8,14228.3,
+2026-11-29T19:23:04,dorm-4g-hotspot,www.alibaba.com,h3,h3,1,88.7,293.2,11318.3,
+2026-11-29T19:23:16,dorm-4g-hotspot,www.tencent.com,h2,h2,1,2397.6,2564.9,2607,
+2026-11-29T19:23:19,dorm-4g-hotspot,www.tencent.com,h3,h3,1,89.3,213.7,252,
+2026-11-29T19:23:20,dorm-4g-hotspot,www.iqiyi.com,h2,h2,1,2363.5,2541.5,7753.4,
+2026-11-29T19:23:29,dorm-4g-hotspot,www.iqiyi.com,h3,h3,1,84.1,235.4,9757.4,
+2026-11-29T19:23:39,dorm-4g-hotspot,www.xiaohongshu.com,h3,,2,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.xiaohongshu.com/
+Call log:
+  - navigating to ""https://www.xiaohongshu.com/"", waiting until ""load""
+"
+2026-11-29T19:23:40,dorm-4g-hotspot,www.xiaohongshu.com,h2,h2,2,0,2680.7,9626.1,
+2026-11-29T19:23:50,dorm-4g-hotspot,www.zhihu.com,h3,,2,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.zhihu.com/
+Call log:
+  - navigating to ""https://www.zhihu.com/"", waiting until ""load""
+"
+2026-11-29T19:23:51,dorm-4g-hotspot,www.zhihu.com,h2,h2,2,0,2890.4,10538.6,
+2026-11-29T19:24:02,dorm-4g-hotspot,www.alibaba.com,h3,h3,2,90.5,298.9,9114.3,
+2026-11-29T19:24:12,dorm-4g-hotspot,www.alibaba.com,h2,h2,2,2556.7,2736.7,14126.2,
+2026-11-29T19:24:27,dorm-4g-hotspot,www.tencent.com,h3,h3,2,64.3,270.2,334.6,
+2026-11-29T19:24:28,dorm-4g-hotspot,www.tencent.com,h2,h2,2,2377.6,2511.2,2549,
+2026-11-29T19:24:31,dorm-4g-hotspot,www.iqiyi.com,h3,h3,2,74.5,250.6,9791.9,
+2026-11-29T19:24:41,dorm-4g-hotspot,www.iqiyi.com,h2,h2,2,2411.7,2552.2,9436.1,
+2026-11-29T19:24:51,dorm-4g-hotspot,www.xiaohongshu.com,h2,h2,3,0,2749,9613.8,
+2026-11-29T19:25:02,dorm-4g-hotspot,www.xiaohongshu.com,h3,h3,3,0,64.5,1147.1,
+2026-11-29T19:25:28,dorm-4g-hotspot,www.zhihu.com,h2,h2,3,0,2933.2,11540.7,
+2026-11-29T19:25:40,dorm-4g-hotspot,www.zhihu.com,h3,h3,3,0,449.6,9093.3,
+2026-11-29T19:25:50,dorm-4g-hotspot,www.alibaba.com,h2,h2,3,2617.3,2880.8,14248.5,
+2026-11-29T19:26:04,dorm-4g-hotspot,www.alibaba.com,h3,h3,3,82.2,262.5,12590.5,
+2026-11-29T19:26:18,dorm-4g-hotspot,www.tencent.com,h2,h2,3,2391.7,2547.4,2585.8,
+2026-11-29T19:26:21,dorm-4g-hotspot,www.tencent.com,h3,,3,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.tencent.com/
+Call log:
+  - navigating to ""https://www.tencent.com/"", waiting until ""load""
+"
+2026-11-29T19:26:22,dorm-4g-hotspot,www.iqiyi.com,h2,h2,3,2489,2644.7,9579.8,
+2026-11-29T19:26:32,dorm-4g-hotspot,www.iqiyi.com,h3,h3,3,71.7,248,9642.3,
+2026-11-29T19:26:42,dorm-4g-hotspot,www.xiaohongshu.com,h3,,4,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.xiaohongshu.com/
+Call log:
+  - navigating to ""https://www.xiaohongshu.com/"", waiting until ""load""
+"
+2026-11-29T19:26:43,dorm-4g-hotspot,www.xiaohongshu.com,h2,h2,4,0,2949,9453.3,
+2026-11-29T19:26:53,dorm-4g-hotspot,www.zhihu.com,h3,h3,4,0,503.1,8372.2,
+2026-11-29T19:27:02,dorm-4g-hotspot,www.zhihu.com,h2,h2,4,0,3043.2,10724.7,
+2026-11-29T19:27:14,dorm-4g-hotspot,www.alibaba.com,h3,h3,4,76,285.7,11880.7,
+2026-11-29T19:27:26,dorm-4g-hotspot,www.alibaba.com,h2,h2,4,2578.3,2762.5,12047.3,
+2026-11-29T19:27:39,dorm-4g-hotspot,www.tencent.com,h3,h3,4,106.1,306.9,374.8,
+2026-11-29T19:27:40,dorm-4g-hotspot,www.tencent.com,h2,h2,4,2394.3,2534.6,2598.8,
+2026-11-29T19:27:43,dorm-4g-hotspot,www.iqiyi.com,h3,h3,4,87.2,287,6160,
+2026-11-29T19:27:50,dorm-4g-hotspot,www.iqiyi.com,h2,h2,4,2423.8,2579.3,10350.6,
+2026-11-29T19:28:01,dorm-4g-hotspot,www.xiaohongshu.com,h2,h2,5,0,2677.3,8733.9,
+2026-11-29T19:28:10,dorm-4g-hotspot,www.xiaohongshu.com,h3,h3,5,0,499.7,7232.7,
+2026-11-29T19:28:18,dorm-4g-hotspot,www.zhihu.com,h2,h2,5,0,2938.9,11088.5,
+2026-11-29T19:28:30,dorm-4g-hotspot,www.zhihu.com,h3,,5,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.zhihu.com/
+Call log:
+  - navigating to ""https://www.zhihu.com/"", waiting until ""load""
+"
+2026-11-29T19:28:31,dorm-4g-hotspot,www.alibaba.com,h2,h2,5,2530.8,2752,10815.3,
+2026-11-29T19:28:42,dorm-4g-hotspot,www.alibaba.com,h3,h3,5,106.8,299.8,8767.2,
+2026-11-29T19:28:52,dorm-4g-hotspot,www.tencent.com,h2,h2,5,2342.6,2502.9,2565.7,
+2026-11-29T19:28:55,dorm-4g-hotspot,www.tencent.com,h3,h3,5,60.9,192,226.6,
+2026-11-29T19:28:56,dorm-4g-hotspot,www.iqiyi.com,h2,h2,5,2395.6,2632.7,14764.7,
+2026-11-29T19:29:11,dorm-4g-hotspot,www.iqiyi.com,h3,h3,5,96.3,225.4,10958.7,
+2026-11-29T19:29:23,dorm-4g-hotspot,www.xiaohongshu.com,h3,h3,6,0,484.9,7141.2,
+2026-11-29T19:29:31,dorm-4g-hotspot,www.xiaohongshu.com,h2,h2,6,0,2679.2,9152.9,
+2026-11-29T19:29:40,dorm-4g-hotspot,www.zhihu.com,h3,h3,6,0,447.1,10702.6,
+2026-11-29T19:29:52,dorm-4g-hotspot,www.zhihu.com,h2,h2,6,0,2907.2,10913.7,
+2026-11-29T19:30:03,dorm-4g-hotspot,www.alibaba.com,h3,h3,6,93.4,332.4,9262.3,
+2026-11-29T19:30:13,dorm-4g-hotspot,www.alibaba.com,h2,h2,6,2530.2,2725.4,11588.8,
+2026-11-29T19:30:26,dorm-4g-hotspot,www.tencent.com,h3,h3,6,64.8,242.2,316.8,
+2026-11-29T19:30:26,dorm-4g-hotspot,www.tencent.com,h2,h2,6,2385.3,2508.5,2590,
+2026-11-29T19:30:30,dorm-4g-hotspot,www.iqiyi.com,h3,h3,6,65.8,249.6,6563.4,
+2026-11-29T19:30:37,dorm-4g-hotspot,www.iqiyi.com,h2,h2,6,2389.9,2536.4,11917.6,
+2026-11-29T19:30:50,dorm-4g-hotspot,www.xiaohongshu.com,h2,h2,7,0,60.7,5347,
+2026-11-29T19:31:05,dorm-4g-hotspot,www.xiaohongshu.com,h3,,7,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.xiaohongshu.com/
+Call log:
+  - navigating to ""https://www.xiaohongshu.com/"", waiting until ""load""
+"
+2026-11-29T19:31:06,dorm-4g-hotspot,www.zhihu.com,h2,h2,7,0,4155.4,13800.7,
+2026-11-29T19:31:20,dorm-4g-hotspot,www.zhihu.com,h3,h3,7,0,493.3,7940,
+2026-11-29T19:31:29,dorm-4g-hotspot,www.alibaba.com,h2,h2,7,2481.3,2691.3,11326.8,
+2026-11-29T19:31:41,dorm-4g-hotspot,www.alibaba.com,h3,h3,7,78.7,274.6,8700,
+2026-11-29T19:31:50,dorm-4g-hotspot,www.tencent.com,h2,h2,7,2536.8,2720.4,2783.6,
+2026-11-29T19:31:54,dorm-4g-hotspot,www.tencent.com,h3,h3,7,76.6,228.4,264.4,
+2026-11-29T19:31:55,dorm-4g-hotspot,www.iqiyi.com,h2,h2,7,2358.4,2529.7,13346.7,
+2026-11-29T19:32:09,dorm-4g-hotspot,www.iqiyi.com,h3,h3,7,59.5,200.4,5226.6,
+2026-11-29T19:32:15,dorm-4g-hotspot,www.xiaohongshu.com,h3,h3,8,0,466.1,6585,
+2026-11-29T19:32:22,dorm-4g-hotspot,www.xiaohongshu.com,h2,h2,8,0,3568.4,9521.5,
+2026-11-29T19:32:32,dorm-4g-hotspot,www.zhihu.com,h3,h3,8,0,494.3,7651.5,
+2026-11-29T19:32:40,dorm-4g-hotspot,www.zhihu.com,h2,h2,8,0,2839.2,10561.2,
+2026-11-29T19:32:51,dorm-4g-hotspot,www.alibaba.com,h3,h3,8,86.1,300,11907.3,
+2026-11-29T19:33:04,dorm-4g-hotspot,www.alibaba.com,h2,h2,8,2683.6,2865.3,14768.3,
+2026-11-29T19:33:19,dorm-4g-hotspot,www.tencent.com,h3,h3,8,66.7,271.9,310.6,
+2026-11-29T19:33:20,dorm-4g-hotspot,www.tencent.com,h2,h2,8,2351.1,2480.4,2545.8,
+2026-11-29T19:33:24,dorm-4g-hotspot,www.iqiyi.com,h3,h3,8,69.5,247.8,6359.1,
+2026-11-29T19:33:31,dorm-4g-hotspot,www.iqiyi.com,h2,h2,8,2551.5,2680,10254.4,
+2026-11-29T19:33:42,dorm-4g-hotspot,www.xiaohongshu.com,h2,h2,9,0,59.8,3096.1,
+2026-11-29T19:33:55,dorm-4g-hotspot,www.xiaohongshu.com,h3,,9,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.xiaohongshu.com/
+Call log:
+  - navigating to ""https://www.xiaohongshu.com/"", waiting until ""load""
+"
+2026-11-29T19:33:55,dorm-4g-hotspot,www.zhihu.com,h2,h2,9,0,2977.5,10614.7,
+2026-11-29T19:34:07,dorm-4g-hotspot,www.zhihu.com,h3,h3,9,0,421.4,7719.6,
+2026-11-29T19:34:15,dorm-4g-hotspot,www.alibaba.com,h2,h2,9,2556,2779.1,12259.2,
+2026-11-29T19:34:28,dorm-4g-hotspot,www.alibaba.com,h3,h3,9,89.3,290.9,11326.6,
+2026-11-29T19:34:40,dorm-4g-hotspot,www.tencent.com,h2,h2,9,2408.8,2568.1,2600.6,
+2026-11-29T19:34:43,dorm-4g-hotspot,www.tencent.com,h3,h3,9,104.7,263.5,299.5,
+2026-11-29T19:34:44,dorm-4g-hotspot,www.iqiyi.com,h2,h2,9,2377.6,2555.9,11759.5,
+2026-11-29T19:34:57,dorm-4g-hotspot,www.iqiyi.com,h3,h3,9,72.4,206,5428.6,
+2026-11-29T19:35:03,dorm-4g-hotspot,www.xiaohongshu.com,h3,h3,10,0,487.6,6333.5,
+2026-11-29T19:35:10,dorm-4g-hotspot,www.xiaohongshu.com,h2,h2,10,0,2653.2,8549.5,
+2026-11-29T19:35:19,dorm-4g-hotspot,www.zhihu.com,h3,,10,,,,"Error: Page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://www.zhihu.com/
+Call log:
+  - navigating to ""https://www.zhihu.com/"", waiting until ""load""
+"
+2026-11-29T19:35:20,dorm-4g-hotspot,www.zhihu.com,h2,h2,10,0,2860.1,10660.4,
+2026-11-29T19:35:31,dorm-4g-hotspot,www.alibaba.com,h3,h3,10,85.9,286.2,9627.4,
+2026-11-29T19:35:41,dorm-4g-hotspot,www.alibaba.com,h2,h2,10,2516.2,2718.4,12199.4,
+2026-11-29T19:35:54,dorm-4g-hotspot,www.tencent.com,h3,h3,10,56.4,215.4,252.9,
+2026-11-29T19:35:55,dorm-4g-hotspot,www.tencent.com,h2,h2,10,2368.2,2490.8,2533.6,
+2026-11-29T19:35:58,dorm-4g-hotspot,www.iqiyi.com,h3,h3,10,67.9,278.7,9967.7,
+2026-11-29T19:36:09,dorm-4g-hotspot,www.iqiyi.com,h2,h2,10,2397.8,2527.5,9234.8,
